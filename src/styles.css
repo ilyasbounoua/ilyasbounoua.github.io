@@ -1,0 +1,20 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #15171a);
+  --text: light-dark(#1b1d21, #e8e9eb);
+  --muted: light-dark(#5c626b, #a2a8b1);
+  --line: light-dark(#dfe2e6, #2e3238);
+  --accent: light-dark(#0b5cad, #7db7f5);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--accent);
+}

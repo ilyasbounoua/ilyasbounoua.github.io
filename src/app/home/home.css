@@ -1,0 +1,47 @@
+:host {
+  display: block;
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.25rem;
+}
+
+h2 {
+  margin: 3rem 0 1rem;
+  font-size: 1.25rem;
+}
+
+h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+article {
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+}
+
+article p {
+  margin: 0.4rem 0;
+}
+
+.role,
+.context,
+.stack {
+  color: var(--muted);
+}
+
+.context,
+.stack {
+  font-size: 0.9rem;
+}

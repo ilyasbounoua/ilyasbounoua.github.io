@@ -1,0 +1,37 @@
+<header>
+  <h1>Ilyas Bounoua</h1>
+  <p class="role">{{ content().role }}</p>
+  <p>{{ content().intro }}</p>
+  <nav>
+    @for (link of profileLinks; track link.url) {
+      <a [href]="link.url">{{ link.label }}</a>
+    }
+    <a [routerLink]="content().otherLang.path" [attr.lang]="content().otherLang.lang">{{
+      content().otherLang.label
+    }}</a>
+  </nav>
+</header>
+
+<main>
+  <h2>{{ content().experienceTitle }}</h2>
+  @for (item of content().experience; track item.id) {
+    <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
+  }
+
+  <h2>{{ content().projectsTitle }}</h2>
+  @for (item of content().projects; track item.id) {
+    <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
+  }
+</main>
+
+<ng-template #entry let-item>
+  <article [id]="item.id">
+    <h3>{{ item.title }}</h3>
+    <p class="context">{{ item.context }}</p>
+    <p>{{ item.summary }}</p>
+    <p class="stack">{{ item.stack.join(' · ') }}</p>
+    @for (link of item.links; track link.url) {
+      <a [href]="link.url">{{ link.label }}</a>
+    }
+  </article>
+</ng-template>
