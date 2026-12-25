@@ -25,6 +25,14 @@ My portfolio: one page, in French and English, with a macaw that talks when you 
   <img src="docs/images/mobile-projects.png" width="31%" alt="Open source section" />
 </div>
 
+## Why a remake?
+
+This replaces my first portfolio, a Jekyll site built on the [Academic Pages](https://github.com/academicpages/academicpages.github.io) template.
+
+It was made for researchers, and its Ruby and Liquid code had little to do with what I write every day. So I started again from scratch, in Angular, with one page instead of twenty.
+
+Links to the old pages still work: they redirect to the new one.
+
 ## Why a macaw?
 
 It comes from [PEP'S](https://github.com/ilyasbounoua/PEPs), a platform for monitoring macaw behaviour that I built with five other students for the Planète Sauvage zoo.
