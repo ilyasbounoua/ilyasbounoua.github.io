@@ -1,8 +1,65 @@
-# Portfolio
+<div align="center">
+  <a href="https://ilyasbounoua.github.io"><img src="docs/images/banner.png" width="640" alt="Ilyas Bounoua, next to a macaw saying: Works on my machine!" /></a>
+</div>
 
-Angular, prerendered to static HTML, FR at `/` and EN at `/en`.
+<div align="center">
 
-- `npm start`: dev server on http://localhost:4200
-- `npm test`, `npm run lint`, `npm run build`
-- All the text lives in `src/app/content.ts`
-- Old site URLs redirect from `src/app/app.routes.ts`
+[![Site: live](https://img.shields.io/badge/site-live-1F6FE5?style=for-the-badge&labelColor=1148A8)](https://ilyasbounoua.github.io)
+![Angular 22](https://img.shields.io/badge/Angular-22-1F6FE5?style=for-the-badge&labelColor=1148A8&logo=angular&logoColor=white)
+[![Deploy](https://img.shields.io/github/actions/workflow/status/ilyasbounoua/ilyasbounoua.github.io/deploy.yml?branch=main&style=for-the-badge&label=deploy&labelColor=1148A8)](https://github.com/ilyasbounoua/ilyasbounoua.github.io/actions/workflows/deploy.yml)
+
+</div>
+
+My portfolio: one page, in French and English, with a macaw that talks when you click it.
+
+**See it live:** [ilyasbounoua.github.io](https://ilyasbounoua.github.io)
+
+## Screenshots
+
+<div align="center">
+  <img src="docs/images/desktop.png" width="95%" alt="Home page on a computer" />
+</div>
+<div align="center">
+  <img src="docs/images/parrot.gif" width="31%" alt="The macaw telling jokes on a phone" />
+  <img src="docs/images/mobile-dark.png" width="31%" alt="English version in dark mode" />
+  <img src="docs/images/mobile-projects.png" width="31%" alt="Open source section" />
+</div>
+
+## Why a macaw?
+
+It comes from [PEP'S](https://github.com/ilyasbounoua/PEPs), a platform for monitoring macaw behaviour that I built with five other students for the Planète Sauvage zoo.
+
+It knows 13 lines. Keep clicking.
+
+## Features
+
+- French at `/`, English at `/en`
+- Light and dark mode, following the system
+- Prerendered to static HTML, so the text shows without JavaScript
+- No cookies, no trackers, no external fonts
+- The macaw is a plain SVG, and it works with the keyboard
+
+## Development
+
+Built with [Angular](https://angular.dev) and TypeScript.
+
+```sh
+npm install
+npm start
+```
+
+`npm start` opens the site on http://localhost:4200.
+
+| Command | Use |
+|---|---|
+| `npm test` | Tests |
+| `npm run lint` | Linter |
+| `npm run build` | Static site in `dist/` |
+
+All the text, macaw jokes included, is in [`src/app/content.ts`](src/app/content.ts).
+
+Each push to `main` runs the linter, the tests and the build, then deploys to GitHub Pages.
+
+## Credits
+
+- [Familjen Grotesk](https://fonts.google.com/specimen/Familjen+Grotesk) font, SIL Open Font License 1.1
