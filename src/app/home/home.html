@@ -1,8 +1,21 @@
 <header class="band bar">
   <a [routerLink]="lang() === 'fr' ? '/' : '/en'">Ilyas Bounoua</a>
-  <a [routerLink]="content().otherLang.path" [attr.lang]="content().otherLang.lang">{{
-    content().otherLang.label
-  }}</a>
+  <div>
+    <button
+      type="button"
+      [attr.aria-label]="content().themeLabel"
+      [title]="content().themeLabel"
+      (click)="toggleTheme()"
+    >
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 3a9 9 0 0 1 0 18z" />
+      </svg>
+    </button>
+    <a [routerLink]="content().otherLang.path" [attr.lang]="content().otherLang.lang">{{
+      content().otherLang.label
+    }}</a>
+  </div>
 </header>
 
 <main>

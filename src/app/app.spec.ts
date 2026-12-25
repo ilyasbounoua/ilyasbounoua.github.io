@@ -33,4 +33,16 @@ describe('routes', () => {
       expect(macaw?.textContent).toContain(phrase);
     }
   });
+
+  it('switches the theme and remembers it', async () => {
+    vi.stubGlobal('matchMedia', () => ({ matches: true }));
+    const harness = await RouterTestingHarness.create('/');
+    const button = harness.routeNativeElement?.querySelector<HTMLButtonElement>('header button');
+    for (const theme of ['light', 'dark']) {
+      button?.click();
+      expect(document.documentElement.style.colorScheme).toBe(theme);
+      expect(localStorage.getItem('theme')).toBe(theme);
+    }
+    vi.unstubAllGlobals();
+  });
 });

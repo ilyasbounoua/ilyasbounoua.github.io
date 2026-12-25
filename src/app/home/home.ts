@@ -19,12 +19,25 @@ export class Home {
   ]);
   protected readonly profileLinks = PROFILE_LINKS;
 
+  private readonly document = inject(DOCUMENT);
+
   constructor() {
-    const document = inject(DOCUMENT);
     const meta = inject(Meta);
     effect(() => {
-      document.documentElement.lang = this.lang();
+      this.document.documentElement.lang = this.lang();
       meta.updateTag({ name: 'description', content: this.content().description });
     });
+  }
+
+  protected toggleTheme(): void {
+    const { style } = this.document.documentElement;
+    const system = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    const theme = (style.colorScheme || system) === 'dark' ? 'light' : 'dark';
+    style.colorScheme = theme;
+    try {
+      localStorage.setItem('theme', theme);
+    } catch {
+      return;
+    }
   }
 }

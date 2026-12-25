@@ -34,7 +34,7 @@ It knows 13 lines. Keep clicking.
 ## Features
 
 - French at `/`, English at `/en`
-- Light and dark mode, following the system
+- Light and dark mode: follows the system, with a button to switch
 - Prerendered to static HTML, so the text shows without JavaScript
 - No cookies, no trackers, no external fonts
 - The macaw is a plain SVG, and it works with the keyboard
