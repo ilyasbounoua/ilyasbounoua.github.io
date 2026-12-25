@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Site: live](https://img.shields.io/badge/site-live-1F6FE5?style=for-the-badge&labelColor=1148A8)](https://ilyasbounoua.github.io)
-![Angular 22](https://img.shields.io/badge/Angular-22-1F6FE5?style=for-the-badge&labelColor=1148A8&logo=angular&logoColor=white)
+[![Angular 22](https://img.shields.io/badge/Angular-22-1F6FE5?style=for-the-badge&labelColor=1148A8&logo=angular&logoColor=white)](https://angular.dev)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/ilyasbounoua/ilyasbounoua.github.io/deploy.yml?branch=main&style=for-the-badge&label=deploy&labelColor=1148A8)](https://github.com/ilyasbounoua/ilyasbounoua.github.io/actions/workflows/deploy.yml)
 
 </div>
