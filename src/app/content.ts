@@ -10,6 +10,7 @@ export interface Project {
   title: string;
   context: string;
   summary: string;
+  points?: string[];
   stack: string[];
   links: Link[];
 }
@@ -17,11 +18,16 @@ export interface Project {
 export interface Content {
   description: string;
   role: string;
+  macawLabel: string;
+  macawPhrases: string[];
+  contact: string;
   intro: string;
   experienceTitle: string;
+  openSourceTitle: string;
   projectsTitle: string;
   otherLang: { label: string; path: string; lang: Lang };
   experience: Project[];
+  openSource: Project[];
   projects: Project[];
 }
 
@@ -32,15 +38,34 @@ export const PROFILE_LINKS: Link[] = [
 
 const PEPS_REPO = 'https://github.com/ilyasbounoua/PEPs';
 const JOB_SEARCH_REPO = 'https://github.com/ilyasbounoua/job-search-claude';
+const PROTON_PR = 'https://github.com/GloriousEggroll/proton-ge-custom/pull/854';
 const SAMWEIGHT_REPO = 'https://github.com/ibouftini/SamWeight2024';
 
 export const CONTENT: Record<Lang, Content> = {
   fr: {
     description: 'Ilyas Bounoua, ingénieur Full-Stack diplômé de Centrale Nantes.',
-    role: 'Ingénieur Full-Stack, Centrale Nantes',
+    role: 'ingénieur Full\u2060-\u2060Stack.',
+    macawLabel: 'Faire parler l’ara',
+    macawPhrases: [
+      'Clique-moi\u00a0!',
+      'Angular\u00a0! Angular\u00a0!',
+      'Ça marche chez moi\u00a0!',
+      'C’est pas un bug, c’est une plume.',
+      'TypeScript\u00a0! TypeScript\u00a0!',
+      'J’ai relu ta PR\u00a0: LGTM\u00a0!',
+      '99 bugs, 1 cacahuète.',
+      'git push --force\u00a0! Oups.',
+      'Croa… pardon, mauvais oiseau.',
+      'Je répète, donc je teste.',
+      'Moi\u00a0? Je viens de PEP’S.',
+      'Arrête de cliquer\u00a0!',
+      'Bon, encore un.',
+    ],
+    contact: 'Un poste, un projet, une question\u00a0? Écrivez-moi.',
     intro:
-      'Je développe des fonctionnalités de bout en bout, du cadrage produit au déploiement, surtout en Angular, TypeScript et Java Spring.',
+      'Diplômé de Centrale Nantes. Je développe des fonctionnalités de bout en bout, du cadrage produit au déploiement, surtout en Angular, TypeScript et Java Spring.',
     experienceTitle: 'Expérience',
+    openSourceTitle: 'Open source',
     projectsTitle: 'Projets',
     otherLang: { label: 'English', path: '/en', lang: 'en' },
     experience: [
@@ -49,9 +74,34 @@ export const CONTENT: Record<Lang, Content> = {
         title: 'Padoa',
         context: 'Stage de fin d’études, avril – septembre 2026',
         summary:
-          'Détection de doublons d’entreprises par SIREN et révocation en masse des accès, sur une plateforme SaaS de santé au travail.',
+          'Six mois de développement full-stack sur une plateforme SaaS de santé au travail.',
+        points: [
+          'Détection des doublons d’entreprises par SIREN, du pipeline d’indexation à l’interface.',
+          'Révocation en masse des accès d’un utilisateur, qui remplace une requête manuelle en base.',
+          'Vérification et enrichissement des prospects créés depuis les déclarations URSSAF.',
+        ],
         stack: ['Angular', 'Redux', 'Node.js', 'TypeScript', 'ElasticSearch'],
         links: [{ label: 'Rapport (version publique)', url: 'files/Padoa_Rapport.pdf' }],
+      },
+    ],
+    openSource: [
+      {
+        id: 'proton-ge',
+        title: 'Proton-GE',
+        context: 'Contribution intégrée, octobre 2026',
+        summary:
+          'Proton-GE fait tourner les jeux Windows sous Linux. J’y ai corrigé la manette DualShock 4 en Bluetooth\u00a0: les vibrations ne marchaient pas, et les activer coupait les commandes.',
+        stack: ['C', 'Wine', 'Linux'],
+        links: [{ label: 'Pull request', url: PROTON_PR }],
+      },
+      {
+        id: 'job-search',
+        title: 'Job Search with Claude Code',
+        context: 'Projet personnel, 2026',
+        summary:
+          'Un espace de travail Claude Code pour organiser sa recherche d’emploi : plan du jour, suivi des candidatures, préparation des appels.',
+        stack: ['Claude Code'],
+        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
       },
     ],
     projects: [
@@ -65,20 +115,11 @@ export const CONTENT: Record<Lang, Content> = {
         links: [{ label: 'Code', url: PEPS_REPO }],
       },
       {
-        id: 'job-search',
-        title: 'Job Search with Claude Code',
-        context: 'Projet open source, 2026',
-        summary:
-          'Un espace de travail Claude Code pour organiser sa recherche d’emploi : plan du jour, suivi des candidatures, préparation des appels.',
-        stack: ['Claude Code'],
-        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
-      },
-      {
         id: 'samweight',
         title: 'SamWeight',
         context: 'Projet avec Hera-Mi, 2024 – 2025',
         summary:
-          'Détection du cancer du sein sur mammographies : sensibilité passée de 70,3 % à 81,2 % à 95 % de spécificité.',
+          'Détection du cancer du sein sur mammographies : sensibilité passée de 70,3\u00a0% à 81,2\u00a0% à 95\u00a0% de spécificité.',
         stack: ['Python', 'Deep learning'],
         links: [{ label: 'Code', url: SAMWEIGHT_REPO }],
       },
@@ -86,10 +127,28 @@ export const CONTENT: Record<Lang, Content> = {
   },
   en: {
     description: 'Ilyas Bounoua, Full-Stack Engineer and Centrale Nantes graduate.',
-    role: 'Full-Stack Engineer, Centrale Nantes',
+    role: 'Full\u2060-\u2060Stack Engineer.',
+    macawLabel: 'Make the macaw talk',
+    macawPhrases: [
+      'Click me!',
+      'Angular! Angular!',
+      'Works on my machine!',
+      'Not a bug, it’s a feather.',
+      'TypeScript! TypeScript!',
+      'Read your PR: LGTM!',
+      '99 bugs, 1 peanut.',
+      'git push --force! Oops.',
+      'Meow… sorry, wrong animal.',
+      'I repeat, therefore I test.',
+      'Me? I’m from PEP’S.',
+      'Stop clicking!',
+      'Fine, one more.',
+    ],
+    contact: 'A job, a project, a question? Write to me.',
     intro:
-      'I build features end to end, from product scoping to deployment, mostly with Angular, TypeScript and Java Spring.',
+      'Centrale Nantes graduate. I build features end to end, from product scoping to deployment, mostly with Angular, TypeScript and Java Spring.',
     experienceTitle: 'Experience',
+    openSourceTitle: 'Open source',
     projectsTitle: 'Projects',
     otherLang: { label: 'Français', path: '/', lang: 'fr' },
     experience: [
@@ -97,10 +156,34 @@ export const CONTENT: Record<Lang, Content> = {
         id: 'padoa',
         title: 'Padoa',
         context: 'End-of-studies internship, April – September 2026',
-        summary:
-          'Duplicate company detection by SIREN and bulk access revocation, on an occupational-health SaaS platform.',
+        summary: 'Six months of full-stack development on an occupational-health SaaS platform.',
+        points: [
+          'Duplicate company detection by SIREN, from the indexing pipeline to the interface.',
+          'Bulk revocation of a user’s access, replacing a manual database query.',
+          'Verification and enrichment of prospects created from URSSAF declarations.',
+        ],
         stack: ['Angular', 'Redux', 'Node.js', 'TypeScript', 'ElasticSearch'],
         links: [{ label: 'Report (public version)', url: 'files/en/Padoa_Report.pdf' }],
+      },
+    ],
+    openSource: [
+      {
+        id: 'proton-ge',
+        title: 'Proton-GE',
+        context: 'Merged contribution, October 2026',
+        summary:
+          'Proton-GE runs Windows games on Linux. I fixed the DualShock 4 controller over Bluetooth: rumble did not work, and turning it on killed the inputs.',
+        stack: ['C', 'Wine', 'Linux'],
+        links: [{ label: 'Pull request', url: PROTON_PR }],
+      },
+      {
+        id: 'job-search',
+        title: 'Job Search with Claude Code',
+        context: 'Personal project, 2026',
+        summary:
+          'A Claude Code workspace for running a job search: daily plan, application tracking, call preparation.',
+        stack: ['Claude Code'],
+        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
       },
     ],
     projects: [
@@ -112,15 +195,6 @@ export const CONTENT: Record<Lang, Content> = {
           'Platform for monitoring macaw behaviour. I built the Angular front end and the first Spring REST API.',
         stack: ['Angular', 'Java', 'Spring', 'PostgreSQL', 'Docker'],
         links: [{ label: 'Code', url: PEPS_REPO }],
-      },
-      {
-        id: 'job-search',
-        title: 'Job Search with Claude Code',
-        context: 'Open source project, 2026',
-        summary:
-          'A Claude Code workspace for running a job search: daily plan, application tracking, call preparation.',
-        stack: ['Claude Code'],
-        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
       },
       {
         id: 'samweight',

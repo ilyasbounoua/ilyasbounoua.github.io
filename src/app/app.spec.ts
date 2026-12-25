@@ -21,4 +21,16 @@ describe('routes', () => {
     expect(harness.routeNativeElement?.textContent).toContain(CONTENT[lang].intro);
     expect(document.documentElement.lang).toBe(lang);
   });
+
+  it('makes the macaw talk on click', async () => {
+    const harness = await RouterTestingHarness.create('/');
+    const macaw = harness.routeNativeElement?.querySelector('app-macaw');
+    const phrases = CONTENT.fr.macawPhrases;
+    expect(macaw?.textContent).toContain(phrases[0]);
+    for (const phrase of [...phrases.slice(1), phrases[0]]) {
+      macaw?.querySelector('button')?.click();
+      await harness.fixture.whenStable();
+      expect(macaw?.textContent).toContain(phrase);
+    }
+  });
 });

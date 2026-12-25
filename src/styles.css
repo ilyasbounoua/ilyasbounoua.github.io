@@ -1,20 +1,31 @@
+@import '@fontsource-variable/familjen-grotesk';
+
 :root {
   color-scheme: light dark;
-  --bg: light-dark(#ffffff, #15171a);
-  --text: light-dark(#1b1d21, #e8e9eb);
-  --muted: light-dark(#5c626b, #a2a8b1);
-  --line: light-dark(#dfe2e6, #2e3238);
-  --accent: light-dark(#0b5cad, #7db7f5);
+  --bg: light-dark(#ffffff, #121317);
+  --text: light-dark(#17181c, #f1f1ef);
+  --muted: light-dark(#5b5f69, #a6aab4);
+  --link: light-dark(#1148a8, #8db8ff);
+  --yellow: #ffc526;
 }
 
 body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
+  font-family: 'Familjen Grotesk Variable', system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.55;
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 2px;
 }

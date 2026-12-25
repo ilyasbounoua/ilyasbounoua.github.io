@@ -1,37 +1,77 @@
-<header>
-  <h1>Ilyas Bounoua</h1>
-  <p class="role">{{ content().role }}</p>
-  <p>{{ content().intro }}</p>
-  <nav>
-    @for (link of profileLinks; track link.url) {
-      <a [href]="link.url">{{ link.label }}</a>
-    }
-    <a [routerLink]="content().otherLang.path" [attr.lang]="content().otherLang.lang">{{
-      content().otherLang.label
-    }}</a>
-  </nav>
+<header class="band bar">
+  <a [routerLink]="lang() === 'fr' ? '/' : '/en'">Ilyas Bounoua</a>
+  <a [routerLink]="content().otherLang.path" [attr.lang]="content().otherLang.lang">{{
+    content().otherLang.label
+  }}</a>
 </header>
 
 <main>
-  <h2>{{ content().experienceTitle }}</h2>
-  @for (item of content().experience; track item.id) {
-    <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
-  }
+  <section class="band hero">
+    <div>
+      <h1>Ilyas Bounoua, {{ content().role }}</h1>
+      <p class="intro">{{ content().intro }}</p>
+      <p class="links">
+        @for (link of profileLinks; track link.url) {
+          <a [href]="link.url">{{ link.label }}</a>
+        }
+      </p>
+    </div>
+    <app-macaw [label]="content().macawLabel" [phrases]="content().macawPhrases" />
+  </section>
 
-  <h2>{{ content().projectsTitle }}</h2>
-  @for (item of content().projects; track item.id) {
-    <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
+  <section class="band experience">
+    <h2>{{ content().experienceTitle }}</h2>
+    @for (item of content().experience; track item.id) {
+      <article [id]="item.id">
+        <div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.context }}</p>
+        </div>
+        <div>
+          <p class="summary">{{ item.summary }}</p>
+          <ul>
+            @for (point of item.points; track point) {
+              <li>{{ point }}</li>
+            }
+          </ul>
+          <p>{{ item.stack.join(', ') }}</p>
+          @for (link of item.links; track link.url) {
+            <a [href]="link.url">{{ link.label }}</a>
+          }
+        </div>
+      </article>
+    }
+  </section>
+
+  @for (section of sections(); track section.title) {
+    <section class="band">
+      <h2>{{ section.title }}</h2>
+      @for (item of section.items; track item.id) {
+        <article [id]="item.id">
+          <div>
+            <h3>{{ item.title }}</h3>
+            <p class="muted">{{ item.context }}</p>
+          </div>
+          <div>
+            <p class="summary">{{ item.summary }}</p>
+            <p class="muted">{{ item.stack.join(', ') }}</p>
+            @for (link of item.links; track link.url) {
+              <a [href]="link.url" [attr.aria-label]="link.label + ' ' + item.title">{{
+                link.label
+              }}</a>
+            }
+          </div>
+        </article>
+      }
+    </section>
   }
 </main>
 
-<ng-template #entry let-item>
-  <article [id]="item.id">
-    <h3>{{ item.title }}</h3>
-    <p class="context">{{ item.context }}</p>
-    <p>{{ item.summary }}</p>
-    <p class="stack">{{ item.stack.join(' · ') }}</p>
-    @for (link of item.links; track link.url) {
+<footer class="band">
+  <p>{{ content().contact }}</p>
+  <p class="links">
+    @for (link of profileLinks; track link.url) {
       <a [href]="link.url">{{ link.label }}</a>
     }
-  </article>
-</ng-template>
+  </p>
+</footer>
