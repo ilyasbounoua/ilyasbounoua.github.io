@@ -32,6 +32,8 @@ export interface Content {
   projects: Project[];
 }
 
+export const EMAIL = 'bounoua.ilyas@outlook.com';
+
 export const PROFILE_LINKS: Link[] = [
   { label: 'GitHub', url: 'https://github.com/ilyasbounoua' },
   { label: 'LinkedIn', url: 'https://www.linkedin.com/in/ilyasbounoua' },

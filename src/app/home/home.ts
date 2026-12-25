@@ -1,7 +1,7 @@
 import { Component, computed, DOCUMENT, effect, inject, input } from '@angular/core';
 import { Meta } from '@angular/platform-browser';
 import { RouterLink } from '@angular/router';
-import { CONTENT, Lang, PROFILE_LINKS } from '../content';
+import { CONTENT, EMAIL, Lang, PROFILE_LINKS } from '../content';
 import { Macaw } from '../macaw/macaw';
 
 @Component({
@@ -17,6 +17,7 @@ export class Home {
     { title: this.content().openSourceTitle, items: this.content().openSource },
     { title: this.content().projectsTitle, items: this.content().projects },
   ]);
+  protected readonly email = EMAIL;
   protected readonly profileLinks = PROFILE_LINKS;
 
   private readonly document = inject(DOCUMENT);
