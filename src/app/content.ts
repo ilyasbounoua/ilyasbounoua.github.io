@@ -40,7 +40,7 @@ export const PROFILE_LINKS: Link[] = [
 ];
 
 const PEPS_REPO = 'https://github.com/ilyasbounoua/PEPs';
-const JOB_SEARCH_REPO = 'https://github.com/ilyasbounoua/job-search-claude';
+const PUSHUPS_REPO = 'https://github.com/ilyasbounoua/pushups-trainer';
 const PROTON_PR = 'https://github.com/GloriousEggroll/proton-ge-custom/pull/854';
 
 export const CONTENT: Record<Lang, Content> = {
@@ -98,13 +98,13 @@ export const CONTENT: Record<Lang, Content> = {
         links: [{ label: 'Pull request', url: PROTON_PR }],
       },
       {
-        id: 'job-search',
-        title: 'Job Search with Claude Code',
+        id: 'pushups-trainer',
+        title: 'Push-ups Trainer',
         context: 'Projet personnel, 2026',
         summary:
-          'Un espace de travail Claude Code pour organiser sa recherche d’emploi : plan du jour, suivi des candidatures, préparation des appels.',
-        stack: ['Claude Code'],
-        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
+          'Application Android gratuite et sans publicité qui mène de la première pompe à 100 d’affilée. Sans compte ni serveur\u00a0: les données restent sur le téléphone.',
+        stack: ['TypeScript', 'React Native', 'Expo', 'Android'],
+        links: [{ label: 'Code', url: PUSHUPS_REPO }],
       },
     ],
     projects: [
@@ -181,13 +181,13 @@ export const CONTENT: Record<Lang, Content> = {
         links: [{ label: 'Pull request', url: PROTON_PR }],
       },
       {
-        id: 'job-search',
-        title: 'Job Search with Claude Code',
+        id: 'pushups-trainer',
+        title: 'Push-ups Trainer',
         context: 'Personal project, 2026',
         summary:
-          'A Claude Code workspace for running a job search: daily plan, application tracking, call preparation.',
-        stack: ['Claude Code'],
-        links: [{ label: 'Code', url: JOB_SEARCH_REPO }],
+          'A free, ad-free Android app that takes you from your first push-up to 100 in a row. No account, no server: your data stays on your phone.',
+        stack: ['TypeScript', 'React Native', 'Expo', 'Android'],
+        links: [{ label: 'Code', url: PUSHUPS_REPO }],
       },
     ],
     projects: [
