@@ -39,7 +39,6 @@ export const PROFILE_LINKS: Link[] = [
 const PEPS_REPO = 'https://github.com/ilyasbounoua/PEPs';
 const JOB_SEARCH_REPO = 'https://github.com/ilyasbounoua/job-search-claude';
 const PROTON_PR = 'https://github.com/GloriousEggroll/proton-ge-custom/pull/854';
-const SAMWEIGHT_REPO = 'https://github.com/ibouftini/SamWeight2024';
 
 export const CONTENT: Record<Lang, Content> = {
   fr: {
@@ -121,7 +120,7 @@ export const CONTENT: Record<Lang, Content> = {
         summary:
           'Détection du cancer du sein sur mammographies : sensibilité passée de 70,3\u00a0% à 81,2\u00a0% à 95\u00a0% de spécificité.',
         stack: ['Python', 'Deep learning'],
-        links: [{ label: 'Code', url: SAMWEIGHT_REPO }],
+        links: [],
       },
     ],
   },
@@ -203,7 +202,7 @@ export const CONTENT: Record<Lang, Content> = {
         summary:
           'Breast cancer detection on mammograms: sensitivity raised from 70.3% to 81.2% at 95% specificity.',
         stack: ['Python', 'Deep learning'],
-        links: [{ label: 'Code', url: SAMWEIGHT_REPO }],
+        links: [],
       },
     ],
   },
