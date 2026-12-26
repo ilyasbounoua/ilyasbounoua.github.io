@@ -40,6 +40,8 @@ export const PROFILE_LINKS: Link[] = [
 ];
 
 const PEPS_REPO = 'https://github.com/ilyasbounoua/PEPs';
+const PLEVENTY_SITE = 'https://pleventy.vercel.app';
+const PLEVENTY_REPO = 'https://github.com/ilyasbounoua/pleventy';
 const PUSHUPS_REPO = 'https://github.com/ilyasbounoua/pushups-trainer';
 const PROTON_PR = 'https://github.com/GloriousEggroll/proton-ge-custom/pull/854';
 
@@ -96,6 +98,18 @@ export const CONTENT: Record<Lang, Content> = {
           'Proton-GE fait tourner les jeux Windows sous Linux. J’y ai corrigé la manette DualShock 4 en Bluetooth\u00a0: les vibrations ne marchaient pas, et les activer coupait les commandes.',
         stack: ['C', 'Wine', 'Linux'],
         links: [{ label: 'Pull request', url: PROTON_PR }],
+      },
+      {
+        id: 'pleventy',
+        title: 'Pleventy',
+        context: 'Projet personnel, 2026',
+        summary:
+          'Les événements de Paris et sa région réunis sur un seul site, avec recherche en langage courant, carte et détection des doublons entre sources.',
+        stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'PostGIS'],
+        links: [
+          { label: 'Site', url: PLEVENTY_SITE },
+          { label: 'Code', url: PLEVENTY_REPO },
+        ],
       },
       {
         id: 'pushups-trainer',
@@ -179,6 +193,18 @@ export const CONTENT: Record<Lang, Content> = {
           'Proton-GE runs Windows games on Linux. I fixed the DualShock 4 controller over Bluetooth: rumble did not work, and turning it on killed the inputs.',
         stack: ['C', 'Wine', 'Linux'],
         links: [{ label: 'Pull request', url: PROTON_PR }],
+      },
+      {
+        id: 'pleventy',
+        title: 'Pleventy',
+        context: 'Personal project, 2026',
+        summary:
+          'Events in Paris and its region on one site, with plain-language search, a map and duplicate detection across sources.',
+        stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'PostGIS'],
+        links: [
+          { label: 'Site', url: PLEVENTY_SITE },
+          { label: 'Code', url: PLEVENTY_REPO },
+        ],
       },
       {
         id: 'pushups-trainer',

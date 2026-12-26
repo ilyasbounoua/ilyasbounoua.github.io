@@ -111,6 +111,10 @@ article a {
   font-weight: 600;
 }
 
+article a + a {
+  margin-left: 1.5rem;
+}
+
 .summary {
   margin-top: 0;
   font-size: 1.2rem;
