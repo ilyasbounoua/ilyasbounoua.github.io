@@ -175,3 +175,8 @@ footer a {
 .band:not(.experience) + .band:not(.experience, footer) {
   padding-top: 0;
 }
+
+.band:not(.experience) + .band:not(.experience, footer) h2 {
+  padding-top: clamp(3rem, 7vw, 6rem);
+  border-top: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
+}
