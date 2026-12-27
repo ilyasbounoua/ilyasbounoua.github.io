@@ -180,3 +180,24 @@ footer a {
   padding-top: clamp(3rem, 7vw, 6rem);
   border-top: 1px solid color-mix(in srgb, var(--muted) 40%, transparent);
 }
+
+.top {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  width: 3rem;
+  height: 3rem;
+  padding: 0.7rem;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  background: #17181c;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.top svg {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+}

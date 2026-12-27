@@ -19,6 +19,7 @@ export interface Content {
   description: string;
   role: string;
   themeLabel: string;
+  topLabel: string;
   macawLabel: string;
   macawPhrases: string[];
   contact: string;
@@ -50,6 +51,7 @@ export const CONTENT: Record<Lang, Content> = {
     description: 'Ilyas Bounoua, ingénieur Full-Stack diplômé de Centrale Nantes.',
     role: 'ingénieur Full\u2060-\u2060Stack.',
     themeLabel: 'Changer de thème',
+    topLabel: 'Retour en haut',
     macawLabel: 'Faire parler l’ara',
     macawPhrases: [
       'Clique-moi\u00a0!',
@@ -146,6 +148,7 @@ export const CONTENT: Record<Lang, Content> = {
     description: 'Ilyas Bounoua, Full-Stack Engineer and Centrale Nantes graduate.',
     role: 'Full\u2060-\u2060Stack Engineer.',
     themeLabel: 'Switch theme',
+    topLabel: 'Back to top',
     macawLabel: 'Make the macaw talk',
     macawPhrases: [
       'Click me!',
