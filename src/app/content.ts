@@ -131,6 +131,15 @@ export const CONTENT: Record<Lang, Content> = {
         stack: ['Angular', 'Java', 'Spring', 'PostgreSQL', 'Docker'],
         links: [{ label: 'Code', url: PEPS_REPO }],
       },
+      {
+        id: 'mutations',
+        title: 'Mutations géniques',
+        context: 'Projet individuel, UCLouvain, 2025',
+        summary:
+          'Compétition de machine learning\u00a0: prédire si une mutation est active à partir de 15\u00a0000 variables. Trois modèles combinés, 87,9\u00a0% de bonnes réponses en moyenne par classe.',
+        stack: ['Python', 'scikit-learn', 'XGBoost', 'LightGBM'],
+        links: [{ label: 'Rapport (en anglais)', url: 'files/en/Gene_Mutations_Report.pdf' }],
+      },
     ],
   },
   en: {
@@ -216,6 +225,15 @@ export const CONTENT: Record<Lang, Content> = {
           'Platform for monitoring macaw behaviour. I built the Angular front end and the first Spring REST API.',
         stack: ['Angular', 'Java', 'Spring', 'PostgreSQL', 'Docker'],
         links: [{ label: 'Code', url: PEPS_REPO }],
+      },
+      {
+        id: 'mutations',
+        title: 'Gene mutations',
+        context: 'Individual project, UCLouvain, 2025',
+        summary:
+          'Machine learning competition: predicting whether a mutation is active from 15,000 features. Three combined models, 87.9% average accuracy per class.',
+        stack: ['Python', 'scikit-learn', 'XGBoost', 'LightGBM'],
+        links: [{ label: 'Report', url: 'files/en/Gene_Mutations_Report.pdf' }],
       },
     ],
   },
