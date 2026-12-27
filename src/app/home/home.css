@@ -13,6 +13,10 @@
   font-weight: 600;
 }
 
+.bar.scrolled {
+  box-shadow: 0 1px color-mix(in srgb, var(--muted) 40%, transparent);
+}
+
 .bar,
 .bar div {
   align-items: center;

@@ -28,6 +28,7 @@ export class Home {
     { title: this.content().projectsTitle, items: this.content().projects },
   ]);
   protected readonly scrolled = signal(false);
+  protected readonly showTop = signal(false);
   protected readonly email = EMAIL;
   protected readonly profileLinks = PROFILE_LINKS;
 
@@ -43,7 +44,8 @@ export class Home {
   }
 
   protected updateScrolled(): void {
-    this.scrolled.set(window.scrollY > 400);
+    this.scrolled.set(window.scrollY > 0);
+    this.showTop.set(window.scrollY > 400);
   }
 
   protected scrollToTop(): void {
