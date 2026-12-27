@@ -104,7 +104,7 @@ export const CONTENT: Record<Lang, Content> = {
         title: 'Pleventy',
         context: 'Projet personnel, 2026',
         summary:
-          'Les événements de Paris et sa région réunis sur un seul site, avec recherche en langage courant, carte et détection des doublons entre sources.',
+          'Les événements de grandes villes de France réunis sur un seul site, avec recherche en langage courant, carte et détection des doublons entre sources.',
         stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'PostGIS'],
         links: [
           { label: 'Site', url: PLEVENTY_SITE },
@@ -130,15 +130,6 @@ export const CONTENT: Record<Lang, Content> = {
           'Plateforme de suivi du comportement des aras. J’ai développé le front Angular et la première API REST Spring.',
         stack: ['Angular', 'Java', 'Spring', 'PostgreSQL', 'Docker'],
         links: [{ label: 'Code', url: PEPS_REPO }],
-      },
-      {
-        id: 'samweight',
-        title: 'SamWeight',
-        context: 'Projet avec Hera-Mi, 2024 – 2025',
-        summary:
-          'Détection du cancer du sein sur mammographies : sensibilité passée de 70,3\u00a0% à 81,2\u00a0% à 95\u00a0% de spécificité.',
-        stack: ['Python', 'Deep learning'],
-        links: [],
       },
     ],
   },
@@ -199,7 +190,7 @@ export const CONTENT: Record<Lang, Content> = {
         title: 'Pleventy',
         context: 'Personal project, 2026',
         summary:
-          'Events in Paris and its region on one site, with plain-language search, a map and duplicate detection across sources.',
+          'Events in major French cities on one site, with plain-language search, a map and duplicate detection across sources.',
         stack: ['TypeScript', 'Next.js', 'PostgreSQL', 'PostGIS'],
         links: [
           { label: 'Site', url: PLEVENTY_SITE },
@@ -225,15 +216,6 @@ export const CONTENT: Record<Lang, Content> = {
           'Platform for monitoring macaw behaviour. I built the Angular front end and the first Spring REST API.',
         stack: ['Angular', 'Java', 'Spring', 'PostgreSQL', 'Docker'],
         links: [{ label: 'Code', url: PEPS_REPO }],
-      },
-      {
-        id: 'samweight',
-        title: 'SamWeight',
-        context: 'Project with Hera-Mi, 2024 – 2025',
-        summary:
-          'Breast cancer detection on mammograms: sensitivity raised from 70.3% to 81.2% at 95% specificity.',
-        stack: ['Python', 'Deep learning'],
-        links: [],
       },
     ],
   },
